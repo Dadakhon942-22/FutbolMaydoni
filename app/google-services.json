@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "356139532837",
+    "project_id": "futbolmaydoni-34cf9",
+    "storage_bucket": "futbolmaydoni-34cf9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356139532837:android:a8d3c7b5e41115c03bb5cc",
+        "android_client_info": {
+          "package_name": "com.example.futbolmaydoni"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDO4Pj5wzTeKV81W7b-H_dgLXRBR3QAQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

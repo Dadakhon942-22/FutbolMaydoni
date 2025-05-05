@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Ism uchun TextInputLayout -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/nameInput"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Ism"
+                android:inputType="textPersonName"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Karta raqami uchun TextInputLayout -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/cardNumberInput"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Karta raqami"
+                android:inputType="number"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Telefon raqami uchun TextInputLayout -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/phoneInput"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Telefon raqami"
+                android:inputType="phone"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Manzil uchun TextInputLayout -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/locationInput"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Manzil (Google Maps link)"
+                android:inputType="textUri"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Rasm URL uchun TextInputLayout -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/imageUrlInput"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Rasm URL"
+                android:inputType="textUri"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Tavsif uchun TextInputLayout -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/descriptionInput"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Tavsif"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:lines="3"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Narx uchun TextInputLayout -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/priceInput"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Narx (so‘m)"
+                android:inputType="numberDecimal"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Saqlash uchun Button -->
+        <Button
+            android:id="@+id/saveBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saqlash"
+            android:padding="12dp"
+            android:backgroundTint="@color/black"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>

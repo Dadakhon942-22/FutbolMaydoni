@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FutbolMaydoni</string>
+    <string name="field_name">Maydon nomi</string>
+    <string name="field_location">Joylashuv</string>
+    <string name="field_distance">1.2 km</string>
+
+</resources>
